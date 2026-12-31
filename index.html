@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>TaskFlow | To-Do List</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="app">
+<header><a class="brand" href="#"><span>✓</span> TaskFlow</a><small id="today"></small></header>
+<section class="hero"><p class="eyebrow">YOUR PERSONAL TASK MANAGER</p><h1>Make today <b>count.</b></h1><p>A little progress each day adds up to big results.</p></section>
+<section class="card"><form id="task-form"><label class="sr-only" for="task-input">New task</label><input id="task-input" maxlength="120" placeholder="What needs to get done?" autocomplete="off"><button type="submit">Add task ＋</button></form>
+<div class="summary"><span><strong id="total-count">0</strong> total tasks</span><span><strong id="remaining-count">0</strong> remaining</span></div>
+<div class="list-heading"><h2>Your tasks</h2><nav><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="active">Active</button><button class="filter" data-filter="completed">Completed</button></nav></div>
+<ul id="task-list" aria-live="polite"></ul><p id="empty-state">No tasks yet. Add your first task above.</p><button id="clear-completed" class="clear">Clear completed tasks</button></section>
+<footer>Built with HTML, CSS &amp; JavaScript · Your tasks stay saved in this browser.</footer></main><script src="script.js"></script></body></html>
